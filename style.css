@@ -1,0 +1,29 @@
+table, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 800px;}
+tr:nth-child(even){
+    background-color: orange;
+color: black;}
+tr:nth-child(odd){
+    background-color: red;
+    color:white}
+tr:nth-child(1){
+    background-color: gray;
+    color: black;}
+td:nth-child(4){
+    text-align: right;}
+td:nth-child(3){
+    text-align: center;}
+td:nth-child(2){
+    text-align: center;}
+td:nth-child(1){
+    text-align: left;}
+th:nth-child(4){
+    text-align: right;}
+th:nth-child(3){
+    text-align: center;}
+th:nth-child(2){
+    text-align: center;}
+th:nth-child(1){
+    text-align: left;}

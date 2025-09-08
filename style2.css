@@ -1,0 +1,25 @@
+table, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 500px;
+    line-height: 10;
+}
+.blue{
+    background-color: blue;
+    color: blue;
+}
+.red{
+    background-color: red;
+    color: red;
+}
+.yellow{
+    background-color: yellow;
+    color: yellow;
+}
+.green{
+    background-color: green;
+    color: green;
+}
+.black{
+    background-color: black;
+}
